@@ -10,7 +10,7 @@ https://isattt.itch.io/gentle-fall
 
 Descarga aqui la traduccion al juego Getle Fall-Español-Prisioner0
 
-Link en "Comunicados" arriba a la derecha!
+Getle Fall en Español PC (https://github.com/PRISIONER0/GetleFall-Espa-ol-Prisioner0/releases/tag/demo-chapter1)
 
 ══════════════════════════════
 
